@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+
+body { 
+    font-family: 'Roboto Slab', sans-serif; /* Main typography style */
+    line-height: 1.6;        /* Default line height for all text content */
+    color: #333;             /* Dark gray color for text readability */
+    margin: 0;               /* Removes default browser outer margins */
+    padding: 10px;           /* Inner spacing between content and screen edges */
+    background: #ffffff;     /* Set background color to pure white */
+    text-align: center;      /* Centers all text elements by default */
+    letter-spacing: 0.5px;   /* Slight spacing between letters for better legibility */
+    overflow-x: hidden;      /* Prevents horizontal scrollbar from appearing */
+    width: 100%;             /* Forces the page to take full available width */
+}
+
+.container { 
+    max-width: 800px;        /* Maximum width limit for large screens */
+    margin: auto;            /* Centers the container horizontally on the page */
+    padding: 10px;           /* Internal padding inside the container */
+    text-align: center;      /* Ensures internal structure remains centered */
+    box-sizing: border-box;  /* Includes padding in width calculation (crucial for layout) */
+    width: 100%;             /* Automatically adapts to mobile screen width */
+}
+
+/* Language Navigation Flags */
+.lang-nav { 
+    display: flex;           /* Enables Flexbox mode to align buttons in a row */
+    justify-content: center; /* Centers navigation buttons horizontally */
+    gap: 25px;               /* Space between each flag button */
+    margin-bottom: 40px;     /* Bottom margin below the flag section */
+}
+
+.flag-btn { 
+    cursor: pointer;         /* Changes cursor to "hand" icon on hover */
+    border: 2px solid transparent; /* Invisible border by default to prevent jumping on active */
+    border-radius: 12px;     /* Rounded corners for the flag buttons */
+    padding: 10px;           /* Inner size of the button */
+    transition: all 0.3s ease; /* Smooth transition for hover animations */
+    background: none;        /* No default background color */
+    font-size: 2.5rem;       /* Set size for emoji flags */
+    line-height: 1;          /* Minimum line height for icon alignment */
+}
+
+.flag-btn:hover { 
+    transform: scale(1.15);  /* Increases flag size by 15% on mouse hover */
+}
+
+.flag-btn.active { 
+    border-color: #2c3e50;   /* Border color for the currently selected flag */
+    background: #f4f4f4;     /* Light gray background for the active button */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Subtle shadow effect for the active state */
+}
+
+/* Titles and Text Blocks */
+h1 { 
+    font-size: 1.6rem;       /* Font size for the main heading */
+    color: #000;             /* Set title color to pure black */
+    text-transform: uppercase; /* Converts all text to capital letters */
+    margin: 30px 0;          /* Vertical spacing: 30px top/bottom, 0 left/right */
+}
+
+.text-block { 
+    margin-bottom: 25px;     /* Spacing below each paragraph block */
+    white-space: pre-line;   /* Respects line breaks written in the HTML code */
+    text-align: center;      /* Centers text inside the block */
+    font-size: 1.3rem;       /* Increased text size for better visibility */
+    font-weight: bold;       /* Apply bold style to paragraph text */
+}
+
+#extra-text {
+    line-height: 3;          /* Large spacing between proverb sentences */
+    margin-top: 40px;        /* Significant space after images */
+    margin-bottom: 10px;     /* Reduced space before the WhatsApp section */
+    display: block;          /* Forces block to occupy full available width */
+    font-weight: bold;       /* Apply bold style to this specific text block */
+}
+
+.link-url { 
+    display: block;          /* Forces link to be on its own line */
+    margin: 20px 0;          /* Vertical margin for spacing */
+    color: #0000EE;          /* Standard web blue for hyperlinks */
+    word-break: break-all;   /* Forces long URLs to wrap to next line if needed */
+    text-decoration: underline; /* Standard underline for identification */
+    font-weight: bold;       /* Makes the URL stand out in bold */
+    transition: color 0.3s ease; /* Smooth color transition on hover */
+}
+
+.link-url:hover { 
+    color: #ff0000;          /* Link turns red when hovered */
+    text-decoration: none;   /* Removes underline during hover state */
+}
+
+/* Image Promotion Grid (MEC & ATOSHI) */
+.promo-grid {
+    display: flex;           /* Aligns columns side-by-side */
+    justify-content: center; /* Centers the columns horizontally */
+    gap: 20px;               /* Gutter space between the two images */
+    flex-wrap: wrap;         /* Wraps images to next line on narrow mobile screens */
+    margin: 30px 0;          /* External margins for the entire grid block */
+}
+
+.promo-item {
+    flex: 1;                 /* Distributes width equally between items */
+    min-width: 300px;        /* Minimum width before stacking on mobile */
+    max-width: 400px;        /* Prevents images from becoming too large on Desktop */
+}
+
+.promo-img {
+    width: 100%;             /* Image fills the entire width of its column */
+    height: auto;            /* Maintains original aspect ratio */
+    border-radius: 12px;     /* Rounded corners for image aesthetics */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Soft shadow around images */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Animation timing */
+    cursor: pointer;         /* Indicates the image is clickable with "hand" cursor */
+}
+
+.promo-img:hover {
+    transform: scale(1.03);  /* Slight 3% zoom effect on hover */
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2); /* Stronger shadow on hover */
+}
+
+/* WhatsApp Global Centering Container */
+.whatsapp-container {
+    margin: 30px 0;          /* Vertical spacing for the button area */
+    text-align: center;      /* Centers the button horizontally */
+}
+
+/* Full Button Style (Link) */
+.whatsapp-link {
+    display: inline-flex;    /* Forces horizontal alignment of icon and text */
+    align-items: center;     /* Centers logo and text vertically within button */
+    justify-content: center; /* Centers the content group inside the button */
+    background-color: #25D366; /* Official WhatsApp Green color */
+    color: white !important; /* Forces text to stay white */
+    padding: 8px 20px;       /* Internal spacing (padding) for the button */
+    border-radius: 50px;     /* Pill-shaped rounded corners */
+    text-decoration: none;   /* Removes default link underline */
+    font-weight: bold;       /* Bold text for the button label */
+    font-size: 1.1rem;       /* Readable button font size */
+    transition: transform 0.3s ease, background-color 0.3s ease; /* Smooth effect */
+    box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3); /* Subtle green shadow */
+    vertical-align: middle;  /* Ensures correct vertical alignment on PC */
+}
+
+.whatsapp-link:hover {
+    background-color: #128C7E; /* Darker green on hover */
+    transform: translateY(-2px); /* Slight lift effect on hover */
+    text-decoration: none;   /* Ensures no underline appears on hover */
+    transition: all 0.3s ease-in-out; /* Smooth transition for color and movement */
+}
+
+.whatsapp-link:hover span {
+    color: white !important; /* Ensures span text remains white on hover */
+}
+
+/* Logo Styling */
+.wa-logo {
+    width: 28px;             /* Fixed width for the WhatsApp logo */
+    height: 28px;            /* Fixed height for the WhatsApp logo */
+    margin-right: 12px;      /* Essential spacing between logo and label */
+    display: block;          /* Prevents inline alignment issues */
+    flex-shrink: 0;          /* Prevents logo from being squashed by flexbox */
+    border-radius: 50%;      /* Forces round shape to hide white corners */
+}
+
+.disclaimer { 
+    font-weight: bold;       /* Bold style for warning text */
+    margin-top: 40px;        /* Significant margin before the disclaimer */
+    text-transform: uppercase; /* Forces all warning text to be uppercase */
+    color: #ff0000;          /* Alert red color for visibility */
+    font-size: 1rem;         /* Slightly smaller text for secondary info */
+    text-align: center;      /* Centers the disclaimer message */
+}
+
+footer { 
+    margin-top: 20px;        /* Margin above the footer section */
+    border-top: 1px solid #eee; /* Very light horizontal separation line */
+    padding-top: 10px;       /* Spacing between the line and footer text */
+}
+
+#wish {
+    font-size: 1.3rem;       /* Specific font size for the closing wish */
+    font-weight: bold;       /* Makes the wish text bold */
+}
+
+.startup-logo { 
+    font-size: 1rem;         /* Size for the "STARTUP !" text */
+    margin-top: 0;           /* Resets top margin */
+    letter-spacing: 2px;     /* Airy letter spacing for a modern logo look */
+    font-weight: bold;       /* Bold logo text */
+}
